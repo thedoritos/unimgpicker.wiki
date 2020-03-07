@@ -10,3 +10,8 @@ If you want to run it on physical device, you have to change following settings.
 
 Please note that the sample runs really slow and laggy on simulators. It's a common problem for all gaming apps. They runs a lot faster on physical device.
 
+## Android
+The sample may run on either Android Emulator or physical device. However, using physical device is highly recommended.
+
+Unity doesn't support x86 for Android, and if you (and possibly you may) use PC with x86, running Emulator with other architecture (such as arm64) is incredibly slow.
+
