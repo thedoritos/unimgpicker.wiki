@@ -13,5 +13,5 @@ Please note that the sample runs really slow and laggy on simulators. It's a com
 ## Android
 The sample may run on either Android Emulator or physical device. However, using physical device is highly recommended.
 
-Unity doesn't support x86 for Android, and if you use computer with x86, running Emulator with other architecture (such as arm64) is incredibly slow.
+Unity doesn't support x86 for Android, and if you use a computer with x86, running Emulator with other architecture (such as arm64) is incredibly slow.
 
